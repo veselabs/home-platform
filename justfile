@@ -32,7 +32,7 @@ bootstrap-flux:
     trap "rm ${private_key_file}" EXIT
     echo -n "${BOOTSTRAP_PRIVATE_KEY}" >"${private_key_file}"
     flux bootstrap git \
-        --url=ssh://git@github.com/veselabs/homelab-platform \
+        --url=ssh://git@github.com/veselabs/home-platform \
         --branch=master \
         --private-key-file="${private_key_file}" \
-        --path=clusters/homelab
+        --path=clusters/home

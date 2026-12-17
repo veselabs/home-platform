@@ -1,5 +1,5 @@
 {
-  description = "homelab-platform";
+  description = "home-platform";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-25.11";
@@ -26,7 +26,7 @@
           modules = [
             {
               env = {
-                BOOTSTRAP_PRIVATE_KEY = "op://veselabs/homelab-platform deploy key/password";
+                BOOTSTRAP_PRIVATE_KEY = "op://veselabs/home-platform deploy key/password";
                 ONEPASSWORD_TOKEN = "op://veselabs/service account auth token/credential";
               };
 
