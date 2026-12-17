@@ -1,1 +1,1 @@
-# homelab-platform
+# home-platform
